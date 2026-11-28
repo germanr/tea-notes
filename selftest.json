@@ -1,27 +1,5 @@
 {
  "v": 1,
- "journal": {
-  "probe-1": {
-   "tried": true,
-   "v": 1,
-   "notes": "prueba é ’ 茶",
-   "wish": false,
-   "at": 1
-  },
-  "probe-2": {
-   "tried": true,
-   "v": 2,
-   "notes": "from a",
-   "wish": false,
-   "at": 2
-  },
-  "probe-3": {
-   "tried": true,
-   "v": 3,
-   "notes": "from b",
-   "wish": false,
-   "at": 3
-  }
- },
+ "journal": {},
  "extras": {}
 }
