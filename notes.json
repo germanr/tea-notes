@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "journal": {
+  "bai-mu-dan-fuding": {
+   "notes": "Veg/fruit light, almost hint of banana? melon? V fresh - lovely though maybe a little too much of the banana slightly sweet thing going on",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "buckwheat-sobacha": {
+   "aka": "Japanese Buckwheat",
+   "notes": "Wheaty & nutty, savory - alright, v different",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  },
+  "darjeeling-lapsang": {
+   "aka": "Darjeeling 3rd Flush Gopaldum Lapsang",
+   "notes": "Complex, dark fruit & smoky, interplay mellowing over the more bitter standard Darjeeling flavor, nice smoky smell - for a black tea I’m a fan!",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "genmaicha": {
+   "notes": "Rice, toasted, savory - okay, strong toast if you’re in the mood for that",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  },
+  "ginger-honey": {
+   "notes": "Not actually tea, strong & warming - great in cold weather & delicious, mom favorite",
+   "tried": true,
+   "v": 4,
+   "wish": false
+  },
+  "gunpowder": {
+   "notes": "Full bodied, strong, slight citrus - solid",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "gyokuro-izumi": {
+   "notes": "Almost ocean water/seafood vibes, but not in a bad way? - particular mood, though the expense to like ratio is off for me",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  },
+  "house-roasted-light": {
+   "aka": "House Roasted Si Ji Chun",
+   "notes": "Medium, some nuttiness, golden bark, tiny hint sweet? - nice, not my preferred taste but pleasant",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "jasmine-green": {
+   "aka": "Green Jasmine Organic",
+   "notes": "Flowery, slightly sweet, not as grassy - alright",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  },
+  "long-jing-organic": {
+   "aka": "Long Jing Select Organic",
+   "notes": "Crisp, bright, refreshing, medium bodied - nice",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "mulberry-leaf": {
+   "notes": "The OG, classic - family (Witi) favorite",
+   "tried": true,
+   "v": 4,
+   "wish": false
+  },
+  "small-batch-long-zhu": {
+   "aka": "Zhang Jin Wan Hong Cha Long Zhu",
+   "notes": "A little dull, smooth, earthy, slight sweetness on second steep -ehh",
+   "tried": true,
+   "v": 1,
+   "wish": false
+  },
+  "tulsi": {
+   "notes": "Herby & rich & slightly sweet, very calming - rebequita favorite",
+   "tried": true,
+   "v": 4,
+   "wish": false
+  },
+  "uji-sencha": {
+   "notes": "Balanced, deep - favorite green so far",
+   "tried": true,
+   "v": 4,
+   "wish": false
+  },
+  "wen-shan-bao-zhong": {
+   "notes": "Like a nice green with additional roastiness & depth, deep green with stone & rain - like, not bitter",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "x-chrysanthemum-white": {
+   "notes": "Floral, bright, light earthiness - v pleasant",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "x-tian-mu-qing-ding": {
+   "notes": "Mossy, earthy, deep grassiness - alright, nicer with shorter steep",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  },
+  "x-wu-yi-organic": {
+   "notes": "Grassy, smooth, mellow - nice",
+   "tried": true,
+   "v": 3,
+   "wish": false
+  },
+  "yunnan-mao-feng": {
+   "notes": "Deep grassy & mineral - alright",
+   "tried": true,
+   "v": 2,
+   "wish": false
+  }
+ },
+ "extras": {
+  "x-chrysanthemum-white": {
+   "desc": "",
+   "name": "Chrysanthemum White Organic",
+   "origin": "China",
+   "type": "white"
+  },
+  "x-tian-mu-qing-ding": {
+   "desc": "",
+   "name": "Tian Mu Qing Ding Organic",
+   "origin": "China",
+   "type": "green"
+  },
+  "x-wu-yi-organic": {
+   "desc": "",
+   "name": "Wu Yi Organic",
+   "origin": "China",
+   "type": "green"
+  }
+ }
+}
